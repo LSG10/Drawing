@@ -106,7 +106,7 @@ class Main():
 
             #update of screen
             pg.display.update()
-            self.clock.tick(100000)
+            self.clock.tick(60)
 
         pg.quit()
         #function moving photos

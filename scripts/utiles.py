@@ -21,11 +21,11 @@ def screen_res(sizes, w_res):
         scale = min(height//9,width//16)
         print(f"height:{(height//9)*9} and width:{(width//16)*16}")
         return (scale*16,scale*9)
-        
+
     elif w_res == [0,1,0]:
         scale = min(height//4,width//3)
         return (scale * 4, scale*3)
-        
+
     elif w_res == [0,0,1]:
         sc_height = root.winfo_screenheight()
         sc_width = root.winfo_screenwidth()
@@ -39,17 +39,23 @@ def screen_res(sizes, w_res):
 def move_photos():
     Files = os.listdir(r"C:\Users\megal\Documents\code\python\THe grind\pictures")
     Files.sort()
-    last = Files[-1]
+    try:
+        last = Files[-1]
+        hello = last[10:]
+        hi = hello[:-4]
+        count = int(hi)
+    except:
+        count = 0 
 
 #   changes
-    #need a conversion to int -through concatatination as last number 
-    
-    hello = last[10:]
-    hi = hello[:-4]
-    count = int(hi)
-    print (count)
-    print (Files)
-    
+    #need a conversion to int -through concatatination as last number
+
+    #hello = last[10:]
+    #hi = hello[:-4]
+    #count = int(hi)
+    #print (count)
+    #print (Files)
+
 
 
 move_photos()
